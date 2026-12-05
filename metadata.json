@@ -1,0 +1,8 @@
+{
+  "name": "ShadowLink Bot Console",
+  "description": "Multi-session WhatsApp bot with phone-number pairing, automation controls, and Gemini AI auto-chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
